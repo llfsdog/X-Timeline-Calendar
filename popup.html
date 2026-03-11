@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>X Date Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">X Date Search</h1>
+
+    <div class="field">
+      <label for="username">当前用户</label>
+      <input type="text" id="username" readonly placeholder="请在 X 用户主页使用" />
+    </div>
+
+    <div class="field">
+      <label for="since">Since (起始日期)</label>
+      <input type="date" id="since" />
+    </div>
+
+    <div class="field">
+      <label for="until">Until (结束日期)</label>
+      <input type="date" id="until" />
+    </div>
+
+    <p id="hint" class="hint hidden"></p>
+
+    <button type="button" id="searchBtn" class="btn">Search</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
